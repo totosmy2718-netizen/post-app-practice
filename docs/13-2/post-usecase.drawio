@@ -1,0 +1,85 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="ページ-1" id="LjALckIaODBzEx_JKrbL">
+    <mxGraphModel dx="1622" dy="1215" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Uzlpp6yjV4IzVc8oDcso-14" edge="1" parent="1" source="Uzlpp6yjV4IzVc8oDcso-1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;libavoidRouting=1;libavoidEdgeSpacing=14;exitX=1;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="Uzlpp6yjV4IzVc8oDcso-4">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-306" y="-53" />
+              <mxPoint x="-306" y="-76" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Uzlpp6yjV4IzVc8oDcso-15" edge="1" parent="1" source="Uzlpp6yjV4IzVc8oDcso-1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;libavoidRouting=1;libavoidEdgeSpacing=14;exitX=1;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="Uzlpp6yjV4IzVc8oDcso-9">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-306" y="-39" />
+              <mxPoint x="-306" y="-21" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Uzlpp6yjV4IzVc8oDcso-1" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;labelPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="訪問者" vertex="1">
+          <mxGeometry height="60" width="30" x="-411" y="-66" as="geometry" />
+        </mxCell>
+        <mxCell id="Uzlpp6yjV4IzVc8oDcso-17" edge="1" parent="1" source="Uzlpp6yjV4IzVc8oDcso-2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;libavoidRouting=1;libavoidEdgeSpacing=14;exitX=0;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="Uzlpp6yjV4IzVc8oDcso-10">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="50" y="-43" />
+              <mxPoint x="50" y="36" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Uzlpp6yjV4IzVc8oDcso-19" edge="1" parent="1" source="Uzlpp6yjV4IzVc8oDcso-2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;libavoidRouting=1;libavoidEdgeSpacing=14;exitX=0;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="Uzlpp6yjV4IzVc8oDcso-11">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="64" y="-29" />
+              <mxPoint x="64" y="94" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Uzlpp6yjV4IzVc8oDcso-20" edge="1" parent="1" source="Uzlpp6yjV4IzVc8oDcso-2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;libavoidRouting=1;libavoidEdgeSpacing=14;exitX=0;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="Uzlpp6yjV4IzVc8oDcso-12">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="78" y="-15" />
+              <mxPoint x="78" y="153" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Uzlpp6yjV4IzVc8oDcso-21" edge="1" parent="1" source="Uzlpp6yjV4IzVc8oDcso-2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;libavoidRouting=1;libavoidEdgeSpacing=14;exitX=0;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="Uzlpp6yjV4IzVc8oDcso-13">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="92" y="-1" />
+              <mxPoint x="92" y="212" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Uzlpp6yjV4IzVc8oDcso-2" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;labelPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="ログイン済み訪問者" vertex="1">
+          <mxGeometry height="60" width="30" x="159" y="-43" as="geometry" />
+        </mxCell>
+        <mxCell id="Uzlpp6yjV4IzVc8oDcso-3" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=none;verticalAlign=top;" value="投稿アプリ" vertex="1">
+          <mxGeometry height="390" width="390" x="-301" y="-135" as="geometry" />
+        </mxCell>
+        <mxCell id="Uzlpp6yjV4IzVc8oDcso-4" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="ユーザー登録をする" vertex="1">
+          <mxGeometry height="47" width="258" x="-231" y="-100" as="geometry" />
+        </mxCell>
+        <mxCell id="Uzlpp6yjV4IzVc8oDcso-9" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="ログインする" vertex="1">
+          <mxGeometry height="47" width="258" x="-231" y="-45" as="geometry" />
+        </mxCell>
+        <mxCell id="Uzlpp6yjV4IzVc8oDcso-10" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="ログアウトする" vertex="1">
+          <mxGeometry height="47" width="258" x="-231" y="12" as="geometry" />
+        </mxCell>
+        <mxCell id="Uzlpp6yjV4IzVc8oDcso-11" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="投稿の一覧を表示する" vertex="1">
+          <mxGeometry height="47" width="258" x="-235" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="Uzlpp6yjV4IzVc8oDcso-12" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="投稿を編集する" vertex="1">
+          <mxGeometry height="47" width="258" x="-231" y="129" as="geometry" />
+        </mxCell>
+        <mxCell id="Uzlpp6yjV4IzVc8oDcso-13" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="投稿を削除する" vertex="1">
+          <mxGeometry height="47" width="258" x="-231" y="188" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
